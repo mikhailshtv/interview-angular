@@ -1,0 +1,12 @@
+<app-card>
+  <div card-header>{{ movie.name }}</div>
+  <div card-body>
+    <label>
+      <input type="checkbox" [checked]="movie.isOnline" (change)="toggleOnline()" />
+      Онлайн
+    </label>
+  </div>
+  <div card-actions>
+    <button (click)="delete.emit(movie.id)">Удалить</button>
+  </div>
+</app-card>
